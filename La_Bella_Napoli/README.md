@@ -115,13 +115,13 @@ Al termine dovrai saper spiegare brevemente, in circa 2–3 minuti:
 | N. | Nome e cognome | Gruppo | Prodotto assegnato | Pull Request inviata e convalidata |
 |---:|---|---|---|:---:|
 | 1 | Christian Salvatore Magarini (C, PM ) | Dolci | [Prodotto] | [ X ] |
-| 2 | Igor Rosario Tsukerman | Dolci | [Prodotto] | [ ] |
-| 3 | Christian Vatiero | Dolci | [Prodotto] | [ ] |
-| 4 | Simone Ariante | Dolci | [Prodotto] | [ ] |
-| 5 | Francesco Preziuso | Dolci | [Prodotto] | [ ] |
-| 6 | Luca Carannante | Dolci | [Prodotto] | [ ] |
-| 7 | Giuseppe Saccoia | Dolci | [Prodotto] | [ ] |
-| 8 | Simone Tosti | Dolci | [Prodotto] | [ ] |
+| 2 | Igor Rosario Tsukerman | Dolci | [Prodotto] | [ X ] |
+| 3 | Christian Vatiero | Dolci | [Prodotto] | [ X ] |
+| 4 | Simone Ariante | Dolci | [Prodotto] | [ X ] |
+| 5 | Francesco Preziuso | Dolci | [Prodotto] | [ X ] |
+| 6 | Luca Carannante | Dolci | [Prodotto] | [ X ] |
+| 7 | Giuseppe Saccoia | Dolci | [Prodotto] | [ X ] |
+| 8 | Simone Tosti | Dolci | [Prodotto] | [ X ] |
 | 9 | Paolo Bassi | Pizze | [Prodotto] | [ ] |
 | 10 | Marco Ivasyuk | Pizze | [Prodotto] | [ ] |
 | 11 | Umberto Soligo | Pizze | [Prodotto] | [ ] |
